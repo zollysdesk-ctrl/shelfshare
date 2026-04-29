@@ -1,0 +1,25 @@
+{
+  "name": "shelfshare",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Peer-to-peer book giveaway and resale app — web + mobile",
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "dev": "turbo run dev",
+    "dev:web": "turbo run dev --filter=@shelfshare/web",
+    "dev:mobile": "turbo run dev --filter=@shelfshare/mobile",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "db:push": "pnpm --filter @shelfshare/database push",
+    "db:reset": "pnpm --filter @shelfshare/database reset"
+  },
+  "devDependencies": {
+    "turbo": "^2.0.0",
+    "typescript": "^5.4.0",
+    "prettier": "^3.2.5"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

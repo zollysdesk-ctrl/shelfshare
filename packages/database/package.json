@@ -1,0 +1,14 @@
+{
+  "name": "@shelfshare/database",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "push": "supabase db push",
+    "reset": "supabase db reset",
+    "diff": "supabase db diff",
+    "types": "supabase gen types typescript --local > ../shared/src/database.types.ts"
+  },
+  "devDependencies": {
+    "supabase": "^1.150.0"
+  }
+}

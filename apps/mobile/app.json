@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "ShelfShare",
+    "slug": "shelfshare",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "shelfshare",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.shelfshare.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "ShelfShare uses your location to find books near you.",
+        "NSCameraUsageDescription": "Take a photo of your book cover when listing.",
+        "NSPhotoLibraryUsageDescription": "Choose a cover photo for your book listings."
+      }
+    },
+    "android": {
+      "package": "com.shelfshare.app",
+      "permissions": ["ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION", "CAMERA"]
+    },
+    "plugins": ["expo-router", "expo-location", "expo-image-picker"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
